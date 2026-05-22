@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, Input, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import {NewComponent} from "./new-component/new-component";
 
@@ -11,4 +11,5 @@ import {NewComponent} from "./new-component/new-component";
 export class App {
   protected readonly title = 'Fundamentals of Angular';
   protected readonly name = 'Veli Luoto';
+  @Input() data: string = 'Yesterday was more sunny than today,and temperature was about 23C';
 }
